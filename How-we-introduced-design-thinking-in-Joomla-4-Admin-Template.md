@@ -1,4 +1,3 @@
-# <span dir="ltr">How we introduced design thinking in Joomla 4 Admin Template</span>
 <span dir="ltr">Joomla has been one of the leading CMSs since 2005.
 However, recently, we are seeing a down curve in its popularity. Its
 market share has gone down. The number of users has been decreasing.
